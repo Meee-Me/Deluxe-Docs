@@ -5,6 +5,6 @@
 window.DELUXE_CONFIG = {
   "mainUrl": "https://deluxemain.com",
   "driveName": "Deluxe Drive",
-  "driveUrl": "https://deluxe-drive.deluxelordd.workers.dev",
+  "driveUrl": "https://drive.deluxemain.com",
   "drivePage": "https://deluxe-drive-xi.vercel.app"
 };

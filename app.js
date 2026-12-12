@@ -13,7 +13,7 @@ var stage=$('#stage'),side=$('#side'),thumbs=$('#thumbs');
    change nothing. */
 var CFG=window.DELUXE_CONFIG||{};
 var MAIN=String(CFG.mainUrl||'https://deluxemain.com').replace(/\/+$/,'');
-var DRIVE=String(CFG.driveUrl||'https://deluxe-drive.deluxelordd.workers.dev').replace(/\/+$/,'');
+var DRIVE=String(CFG.driveUrl||'https://drive.deluxemain.com').replace(/\/+$/,'');
 var driveOrigin='';try{driveOrigin=new URL(DRIVE).origin}catch(e){}
 var SESSION_KEY='deluxe.session.v1';
 var auth=null,memStore={},memAuth=null;
