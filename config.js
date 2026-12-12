@@ -3,7 +3,7 @@
    driveUrl:  the Deluxe Drive server, which keeps the file contents
    drivePage: where people open the drive */
 window.DELUXE_CONFIG = {
-  "mainUrl": "https://deluxe-main.vercel.app",
+  "mainUrl": "https://deluxemain.com",
   "driveName": "Deluxe Drive",
   "driveUrl": "https://deluxe-drive.deluxelordd.workers.dev",
   "drivePage": "https://deluxe-drive-xi.vercel.app"
